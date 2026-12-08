@@ -1,6 +1,6 @@
 cask "filamental" do
-  version "0.5.24"
-  sha256 "d04c0f6df00423aa6e2f89732f551028b736949823ec21e642ddaf0afd73a5ec"
+  version "0.5.25"
+  sha256 "71df9e040423b62bb29f23428d17ac75db2545be7db222f8847b3cc44153633a"
 
   # No `verified:` here. It was deprecated in the same Homebrew that disabled
   # :catalina, and the audit says to rely on the default URL verification. Fixed
